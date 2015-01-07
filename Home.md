@@ -20,6 +20,7 @@ before (or maybe just after) the first stable release
 after the first stable release
 
 - [ ] Support Google™ Documents.
+- [ ] Use POSIX-compatible shell (/bin/sh) for more portability.
 - [ ] Improve `debug` mode.
 - [ ] Improve `update`.
 - [ ] Port to a more cross-platform language like Perl or Python.

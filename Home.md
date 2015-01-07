@@ -11,10 +11,9 @@ before (or maybe just after) the first stable release
 - [ ] Sync support.
    (move files and folder, that no longer exist on the Drive™ folder, to a trash folder in the local folder).
 - [ ] List the contents of the Drive™ folder.
-- [ ] Make `help` printed only once.
 - [x] \(Partially done\) Complete the help & documentations.
-- [x] \(Partially done\) Decode special characters, e.g. `&quot;` to `"` , and `&#39;` to `'`.
-- [x] \(Partially done\) Change some special characters, e.g. `:` and `/` to `-`.
+- [x] \(Partially done\) Decode special characters; e.g., `&quot;` to `"` , and `&#39;` to `'`.
+- [x] \(Partially done\) Change some special characters; e.g., `:` and `/` to `-`.
 
 ### Long-Term TODOs:
 after the first stable release
@@ -25,7 +24,7 @@ after the first stable release
 - [ ] Improve `update`.
 - [ ] Port to a more cross-platform language like Perl or Python.
 - [ ] Support sub-folders and sub-files in `choose` & `exclude`.
-- [ ] Allow overwriting files on some condition, e.g. if the file on the Drive™ is newer.
+- [ ] Allow overwriting files on some condition; e.g., if the file on the Drive™ is newer.
 - [ ] Allow switching between full-path or relative-path, in `Now in downloading/folder/`.
 - [ ] Provide more switches to customize the output font format (e.g. weight, color).
 - [ ] Support continuing the download of the big files that need confirmation.

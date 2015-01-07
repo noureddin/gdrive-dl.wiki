@@ -10,7 +10,7 @@ before (or maybe just after) the first stable release
 
 - [ ] Sync support.
    (move files and folder, that no longer exist on the Drive™ folder, to a trash folder in the local folder).
-- [ ] List the contents of the cloud folder.
+- [ ] List the contents of the Drive™ folder.
 - [ ] Make `help` printed only once.
 - [x] \(Partially done\) Complete the help & documentations.
 - [x] \(Partially done\) Decode special characters, e.g. `&quot;` to `"` , and `&#39;` to `'`.
@@ -19,6 +19,7 @@ before (or maybe just after) the first stable release
 ### Long-Term TODOs:
 after the first stable release
 
+- [ ] Support Google™ Documents.
 - [ ] Improve `debug` mode.
 - [ ] Improve `update`.
 - [ ] Port to a more cross-platform language like Perl or Python.
